@@ -12,7 +12,7 @@ safety note. Five versions are committed as successive revisions
 100g/18% table-first champion last), applying prior recipe-field
 evidence: exact gram totals, percentages, numbered steps.
 
-Current revision: 0 (scaffold).
+Current revision: 1 (story-first 30g/20% Morning Lavender).
 
 ## Run it
 
