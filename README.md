@@ -12,7 +12,7 @@ safety note. Five versions are committed as successive revisions
 100g/18% table-first champion last), applying prior recipe-field
 evidence: exact gram totals, percentages, numbered steps.
 
-Current revision: 4 (pyramid-first 60g/20% Three-Storey Lavender).
+Current revision: 5 (champion, table-first 100g/18% Libre-Inspired Kitchen Perfume).
 
 ## Run it
 

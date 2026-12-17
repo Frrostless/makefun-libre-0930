@@ -3,19 +3,24 @@
 Writes one short DIY perfume recipe (at most 800 characters) to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 Five versions are committed as successive revisions, champion last.
-This revision: 4, pyramid-first 60g/20% Three-Storey Lavender.
+This revision: 5, champion, table-first 100g/18% Libre-Inspired
+Kitchen Perfume (most scannable: numbers in title, gram table
+first screen, percentages, numbered steps, patch-test note;
+gram amounts sum to exactly 100.0g).
 """
 
 import os
 
-RECIPE = """Three-Storey Lavender — Libre-inspired, original | 60g bottle | 20% oils
-Build it like the pyramid smells. Weigh on a 0.1g scale into clean glass:
-TOP (bright): lavender oil 2.6g (also heart), mandarin oil 1.4g, blackcurrant accord 0.7g, petitgrain oil 0.7g.
-HEART (white flowers): orange blossom accord 2.0g, jasmine accord 1.3g.
-BASE (warm): musk accord 1.4g, vanilla accord 0.9g, cedar oil 0.7g, ambergris accord 0.3g.
-Oils total 12.0g (20%); perfumer's alcohol 48.0g; batch total 60.0g.
-1) Add base first, then heart, then top; swirl 30 seconds after each storey. 2) Add alcohol slowly, cap, shake 1 minute. 3) Macerate 14 days in a dark cupboard, shaking daily; rest 48 hours and test on paper.
-Safety: patch-test inside the elbow, wait 24 hours; avoid use if redness or itching."""
+RECIPE = """Libre-Inspired Kitchen Perfume — 100g, 18% oils, 11 notes, 1 bottle
+Original beginner blend, not the proprietary formula. Weigh into clean glass (0.1g scale):
+TOP: lavender oil 4.0g (also heart), mandarin oil 2.0g, blackcurrant accord 1.0g, petitgrain oil 1.0g
+HEART: orange blossom accord 3.0g, jasmine accord 2.0g
+BASE: musk accord 2.0g, vanilla accord 1.5g, cedar oil 1.0g, ambergris accord 0.5g
+Oils total 18.0g (18%) + perfumer's alcohol 82.0g = 100.0g batch. Halve every amount for a 50g bottle.
+1) Add base, heart, then top oils; swirl 30 seconds.
+2) Add alcohol slowly; cap and shake 1 minute.
+3) Macerate dark/cool 14 days, shaking daily; rest 48 hours more, then test on paper.
+Safety: patch-test one spray on inner elbow, wait 24h; stop if redness/itching. Keep from eyes and flames."""
 
 
 def main() -> None:
