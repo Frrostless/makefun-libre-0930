@@ -3,19 +3,21 @@
 Writes one short DIY perfume recipe (at most 800 characters) to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 Five versions are committed as successive revisions, champion last.
-This revision: 2, checklist card 50g/18% Kitchen Checklist No.5.
+This revision: 3, table-first 100g/15% Lavender Ledger.
 """
 
 import os
 
-RECIPE = """Kitchen Checklist No.5 — Libre-inspired, 50g bottle, 18% oils
-Original blend, not the proprietary formula. Tick off each weight (0.1g scale, clean glass):
-[ ] TOP lavender oil 2.00g (also heart) · mandarin oil 1.00g · blackcurrant accord 0.50g · petitgrain oil 0.50g
-[ ] HEART orange blossom accord 1.50g · jasmine accord 1.00g
-[ ] BASE musk accord 1.00g · vanilla accord 0.75g · cedar oil 0.50g · ambergris accord 0.25g
-[ ] Oils subtotal 9.00g (18%) · perfumer's alcohol 41.00g · batch total 50.00g
-1) Weigh base, heart, top in that order; swirl 30 seconds. 2) Add alcohol slowly, cap, shake 1 minute. 3) Macerate 14 days dark/cool, shake daily; rest 48 hours; test on paper before skin.
-Safety: patch-test inside the elbow and wait 24 hours; do not use if redness or itching occurs."""
+RECIPE = """Lavender Ledger — Libre-inspired perfume | 100g batch | 15% oils | 1 bottle
+Original interpretation, not the proprietary formula. Weigh (0.1g scale):
+Note | Ingredient | Grams
+Top+heart | lavender oil | 3.5g
+Top | mandarin oil 1.5g · blackcurrant accord 1.0g · petitgrain oil 1.0g
+Heart | orange blossom accord 2.5g · jasmine accord 1.5g
+Base | musk accord 1.5g · vanilla accord 1.0g · cedar oil 1.0g · ambergris accord 0.5g
+Oils total 15.0g (15%) + perfumer's alcohol 85.0g = 100.0g total. Halve all amounts for 50g.
+1) Add base, heart, then top oils to a clean glass bottle; swirl 30 seconds. 2) Add alcohol, cap, shake 1 minute. 3) Macerate dark/cool 14 days, shake daily; rest 48 hours, test on paper.
+Safety: patch-test one spray inside the elbow, wait 24 hours; stop if redness/itching."""
 
 
 def main() -> None:
