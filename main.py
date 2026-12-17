@@ -3,21 +3,19 @@
 Writes one short DIY perfume recipe (at most 800 characters) to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it.
 Five versions are committed as successive revisions, champion last.
-This revision: 3, table-first 100g/15% Lavender Ledger.
+This revision: 4, pyramid-first 60g/20% Three-Storey Lavender.
 """
 
 import os
 
-RECIPE = """Lavender Ledger — Libre-inspired perfume | 100g batch | 15% oils | 1 bottle
-Original interpretation, not the proprietary formula. Weigh (0.1g scale):
-Note | Ingredient | Grams
-Top+heart | lavender oil | 3.5g
-Top | mandarin oil 1.5g · blackcurrant accord 1.0g · petitgrain oil 1.0g
-Heart | orange blossom accord 2.5g · jasmine accord 1.5g
-Base | musk accord 1.5g · vanilla accord 1.0g · cedar oil 1.0g · ambergris accord 0.5g
-Oils total 15.0g (15%) + perfumer's alcohol 85.0g = 100.0g total. Halve all amounts for 50g.
-1) Add base, heart, then top oils to a clean glass bottle; swirl 30 seconds. 2) Add alcohol, cap, shake 1 minute. 3) Macerate dark/cool 14 days, shake daily; rest 48 hours, test on paper.
-Safety: patch-test one spray inside the elbow, wait 24 hours; stop if redness/itching."""
+RECIPE = """Three-Storey Lavender — Libre-inspired, original | 60g bottle | 20% oils
+Build it like the pyramid smells. Weigh on a 0.1g scale into clean glass:
+TOP (bright): lavender oil 2.6g (also heart), mandarin oil 1.4g, blackcurrant accord 0.7g, petitgrain oil 0.7g.
+HEART (white flowers): orange blossom accord 2.0g, jasmine accord 1.3g.
+BASE (warm): musk accord 1.4g, vanilla accord 0.9g, cedar oil 0.7g, ambergris accord 0.3g.
+Oils total 12.0g (20%); perfumer's alcohol 48.0g; batch total 60.0g.
+1) Add base first, then heart, then top; swirl 30 seconds after each storey. 2) Add alcohol slowly, cap, shake 1 minute. 3) Macerate 14 days in a dark cupboard, shaking daily; rest 48 hours and test on paper.
+Safety: patch-test inside the elbow, wait 24 hours; avoid use if redness or itching."""
 
 
 def main() -> None:
